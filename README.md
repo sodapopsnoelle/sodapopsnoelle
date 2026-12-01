@@ -6,4 +6,4 @@
 <img src="https://i.postimg.cc/VkgCQHw1/IMG-0076.png" width=450>
 
 
-[𝗌𝗍𝗋𝖺𝗐𝗉𝖺𝗀𝖾](https://maxbroussard.straw.page) , [𝖺𝗍𝖺𝖻𝗈𝗈𝗄](https://maxbroussard.atabook.org)
+[𝗌𝗍𝗋𝖺𝗐𝗉𝖺𝗀𝖾](https://sodapopsnoelle.straw.page) , [𝖺𝗍𝖺𝖻𝗈𝗈𝗄](https://sodapopcurtis.atabook.org)
